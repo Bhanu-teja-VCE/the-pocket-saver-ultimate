@@ -1,8 +1,9 @@
 {
-  "name": "finance-tracker",
+  "name": "the-pocket-saver-ultimate",
   "private": true,
   "type": "module",
-  "version": "0.0.0",
+  "version": "2.0.0",
+  "description": "Playful Kawaii-Themed Student Finance Manager featuring Dual-Engine AI (Groq Llama 3.3 & Google Gemini), NLP Quick-Add, Voice Logging, and Local-First Privacy.",
   "homepage": "https://Bhanu-teja-VCE.github.io/the-pocket-saver-ultimate/",
   "scripts": {
     "dev": "tsx server.ts",
@@ -21,6 +22,7 @@
     "framer-motion": "^12.23.24",
     "jspdf": "^3.0.4",
     "jspdf-autotable": "^5.0.2",
+    "lightningcss-win32-x64-msvc": "^1.32.0",
     "lucide-react": "^0.555.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
